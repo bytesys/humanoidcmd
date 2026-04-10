@@ -1,0 +1,27 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "HumanoidCMD",
+    "description": "",
+    "home_page_url": "https://humanoidcmd.com",
+    "feed_url": "https://humanoidcmd.com/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "HumanoidCMD Editorial"
+    },
+    "items": [
+        {
+            "id": "https://humanoidcmd.com/humanoidcmd-humanoid-robotics-embodied-ai-and-robot-workflows.html",
+            "url": "https://humanoidcmd.com/humanoidcmd-humanoid-robotics-embodied-ai-and-robot-workflows.html",
+            "title": "HumanoidCMD: Humanoid Robotics, Embodied AI &amp; Robot Workflows",
+            "summary": "Explore practical guides to humanoid robotics, embodied AI, robot software, control systems, and the technical workflows behind human-like machines. HumanoidCMD covers humanoid robots, embodied AI, control software, and practical workflows for understanding the systems, tools, and infrastructure behind next-generation robotics. ## What HumanoidCMD covers **Humanoid&hellip;",
+            "content_html": "<p>Explore practical guides to humanoid robotics, embodied AI, robot software, control systems, and the technical workflows behind human-like machines.<br><br>HumanoidCMD covers humanoid robots, embodied AI, control software, and practical workflows for understanding the systems, tools, and infrastructure behind next-generation robotics.<br><br>## What HumanoidCMD covers<br><br>**Humanoid Robotics**<br>Mechanical systems, locomotion, manipulation, sensing, and the hardware platforms driving humanoid robot development.<br><br>**Embodied AI**<br>Perception, action, navigation, multimodal reasoning, and the software intelligence that lets robots operate in physical environments.<br><br>**Robot Software**<br>Simulation tools, middleware, control stacks, testing environments, and development workflows for modern robotics.<br><br>**Control Systems**<br>Motion planning, balancing, feedback loops, autonomy stacks, and the technical systems that keep robots stable and useful.<br><br>**Automation**<br>Command-line tools, scripts, robot pipelines, and deployment workflows for practical robotics engineering.<br><br>Read more</p>",
+            "author": {
+                "name": "HumanoidCMD Editorial"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-04-10T20:30:20+02:00",
+            "date_modified": "2026-04-10T20:30:20+02:00"
+        }
+    ]
+}
